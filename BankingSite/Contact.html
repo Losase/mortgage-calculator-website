@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="jquery-3.7.1.min.js"></script>
+    <script defer src="validation.js"></script>
+    <title>Banco Fortuno</title>
+</head>
+<script>
+    $(document).ready(function(){
+    $("#submit").click(function(){
+        $("#submittext").slideDown("slow")
+    });
+});
+</script>
+
+<style>
+    /*CSS for form*/
+    input[type=text], input[type=email], select, textarea{
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 4px;
+        box-sizing: border-box;
+        margin-top: 6px;
+        margin-bottom: 16px;
+        display: flex;
+        justify-content: center;
+    }
+
+    input[type=text], input[type=email]{
+        border-bottom: solid green;
+    }
+
+    #submit, #reset{
+        background-color: green;
+        border: none;
+        border-radius: 4px;
+        padding: 12px;
+        color: white;
+        font-weight: 200;
+        display: flex;
+        justify-content: center;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+        width: 100px;
+    }
+
+    #submit:hover {
+        background-color: darkgreen;
+    }
+    
+    #reset:hover {
+        background-color: darkgreen;
+    }
+
+    .buttons{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .contactbox{
+        border-radius: 5px;
+        background-color: lightgrey;
+        padding: 12px 20px;
+        width: 50%;
+        margin: 50px auto;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+
+    }
+
+    .contactbox h3{
+        text-align: center;
+        margin-bottom: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: large;
+    }
+
+    label{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: medium;
+        color: green;
+    }
+
+
+    /*validation*/
+    #nameerror, #texterror, #emailerror{
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(255, 54, 54);
+        font-size: 13px;
+        padding-bottom: 20px;
+    }
+
+    #submittext{
+        background-color: darkgrey;
+        color: green;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+        text-align: center;
+        margin: 20px;
+        border: none;
+        border-radius: 6px;
+    }
+
+</style>
+
+<body>
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="homenav">
+                <a href="Home.html" id="Banco">Banco Fortuno</a>
+            </div>
+            <div class="navsection">
+                    <ul class="navlinks">
+                    <li><a href="Home.html" id="home">Home</a></li>
+                    <li><a href="MortgageCal.html">Mortage Calculator</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="Services.html">Our Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>    
+
+
+<!--Contact box-->
+    <div class="contactbox">
+        <form id="form">
+
+            <h3>Contact us: </h3>
+
+            <label for="name">Full Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Write Your Full Name">
+            <div id="nameerror"></div>
+            <br>
+    
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="Write Email Here">                
+            <div id="emailerror"></div>
+            <br>
+
+            <label for="sudject">Sudject</label>
+            <select id="sudject" name="sudject">
+                <option value="mortgage">Mortgage</option>
+                <option value="loan">Loan</option>
+                <option value="advice">Advice</option>
+            </select>
+            <br>
+
+            <label for="message">Message</label><br>
+             <textarea id="message" name="message" placeholder="Write Something..." style="height: 200px;"></textarea>
+             <div id="texterror"></div>
+             <br>
+
+             <div class="buttons">
+                <input type="submit" value="Submit" id="submit" onclick="validation(event)">
+                <input type="reset" value="Reset" id="reset">
+            </div>
+
+            <div id="submittext"></div>
+
+        </form>
+    </div>
+    
+</body>
+
+<footer class="footer">
+    <div class="footcontent">
+        <div class="contactdet">
+            <div class="contact">
+                <p>Email:bancofortuno@gmail.com</p>
+                <p>Telephone: +44 7467 90901</p>
+                <p>Address: España, Madrid</p>
+                <p> Postcode: MD20 20P</p>
+            </div>
+        </div>
+        <div class="services">
+            <h5>Services</h5>
+            <p>Rent</p>
+            <p>Mortgage</p>
+            <p>Loan</p>
+            <p>Finance advise</p>
+            <p>Money</p>
+            <p>Calcutions</p>
+        </div>
+    </div>
+    <hr>
+    <div class="bottom">
+        <div class="copyright">
+            <p>©Banco Fortuno. All Rights Reserved</p>
+        </div>
+        <div class="icons">
+            <a href="instagram.com"><img src="instagram.png" alt="instagram" width="60px" height="40px"></a>
+            <a href="twitter.com"><img src="twitter.png" alt="twitter" width="40px" height="40px"></a>
+            <a href="linkedin.com"><img src="linkedin.png" alt="linkedin" width="40px" height="40px" ></a>
+
+        </div>
+    </div>
+</footer>
+
+</htm

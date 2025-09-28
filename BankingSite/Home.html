@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="navbar.css"> 
+    <link rel="stylesheet" href="footer.css">
+    <title>Banco Fortuno</title>
+
+</head>
+<style>
+
+    /* buttons */
+
+    #Morg{
+        border:none;
+        border-radius: 6px;
+        background-color: rgb(0, 41, 0);
+        color: white;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 12px;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+    }
+    #Morg:hover{
+        background-color: rgb(0, 20, 0);
+    }
+
+    #about{
+        color: white;
+        text-align: center;
+        font-size: 18px;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        background-color: green;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+    }
+
+    #about:hover{
+        background-color: darkgreen;
+    }
+
+    /*Hero section content*/
+
+    .contentsec{
+        text-align: center;
+        width: 85%;
+        display: flex;
+        justify-content: center;
+        padding: 80px;
+    }
+
+     .HeroSection{
+        background-image: url(mortgage.png) ;
+        height: 75vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 50px 10%;
+     }
+
+     .heading{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 200;
+        font-size: 25px;
+        width: 500px;
+        color: white;
+     }
+     
+     .content{
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+        font-weight: 100;
+        font-size: 18px;
+        width: 500px;
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 5px;
+        color: white;
+    }
+
+    @media screen and (max-width: 600px) {
+        .heading{
+            font-size: 18px;
+            text-align: center;
+        }
+        .content{
+            font-size: 14px;
+        }
+        .HeroSection{
+            display: flex;
+            justify-content: center;
+            height: auto;
+        }
+
+    }
+
+
+</style>
+
+<body> 
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="homenav">
+                <a href="Home.html" id="Banco">Banco Fortuno</a>
+            </div>
+            <div class="navsection">
+                    <ul class="navlinks">
+                    <li><a href="Home.html" id="home">Home</a></li>
+                    <li><a href="MortgageCal.html">Mortage Calculator</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="Services.html">Our Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!--Hero Section-->
+    <div class="HeroSection">
+    
+        <div class="contentsec">
+            <div class="div-left">
+                <div class="heading">
+                    <h3>
+                        <strong>
+                        Welcome to Banco Fortuno, Here we offer comprehensive support for your mortgage
+                        </strong>     
+                    </h3>
+                </div>
+                <div class="content">
+                    <p>
+                        Go to our Mortgage caluclator to calculate your mortgage loan
+                    </p>
+                </div>
+                <div class="button">
+                    <button onclick="document.location='MortgageCal.html'" id="Morg">Mortage Calculator</button>
+                    <button onclick="document.location='AboutUs.html'" id="about">About Us</button>
+                </div>
+
+            </div>
+        </div>
+    </div>    
+</body>
+
+<footer class="footer">
+    <div class="footcontent">
+        <div class="contactdet">
+            <div class="contact">
+                <p>Email:bancofortuno@gmail.com</p>
+                <p>Telephone: +44 7467 90901</p>
+                <p>Address: España, Madrid</p>
+                <p> Postcode: MD20 20P</p>
+            </div>
+        </div>
+        <div class="services">
+            <h5>Services</h5>
+            <p>Rent</p>
+            <p>Mortgage</p>
+            <p>Loan</p>
+            <p>Finance advise</p>
+            <p>Money</p>
+            <p>Calcutions</p>
+        </div>
+    </div>
+
+    <hr>
+    <div class="bottom">
+        <div class="copyright">
+            <p>©Banco Fortuno. All Rights Reserved</p>
+        </div>
+        <div class="icons">
+            <a href="instagram.com"><img src="instagram.png" alt="instagram" width="60px" height="40px"></a>
+            <a href="twitter.com"><img src="twitter.png" alt="twitter" width="40px" height="40px"></a>
+            <a href="linkedin.com"><img src="linkedin.png" alt="linkedin" width="40px" height="40px" ></a>
+
+        </div>
+    </div>
+</footer>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <title>Banco Fortuno</title>
+
+</head>
+<script>
+    $(document).ready(function(){
+        $(".button").click(function(){
+            $(".writing").animate({
+                height: `toggle`
+            });
+        });
+    });
+</script>
+
+<style>
+    h1{
+        display: flex;
+        justify-content: center;
+        color: green;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 50px;
+        padding: 20px;
+    }
+
+    .writing, .button{
+        padding: 10px;
+        text-align: center;
+        background-color: rgb(0, 61, 0);
+        border: none;
+        border-radius: 6px;
+        margin: 10px; 
+    }
+
+    .rent{
+        background-color: darkgreen;
+        padding: 20px;
+        margin: 20px;
+        border: none;
+        border-radius: 6px;
+        height: 550px;
+        color: white;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+    }
+    
+    .writing{
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        padding: 30px;
+        display: none;
+    }
+
+    .button{
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        font-weight: bold;
+        box-shadow: 2px 2px 2px rgb(5, 48, 0);
+     }
+
+    .button:hover{
+        background-color: rgb(0, 22, 0);
+    }
+
+    .service{
+        display: flex;
+        justify-content: center;
+        margin: 65px;
+        padding: 20px;
+    }
+
+    .intro p{
+        display: flex;
+        justify-content: center;
+        color: green;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        text-align: center;
+        width: 65%;
+        margin: 50px auto;
+    }
+
+    .rent img{
+        border: none;
+        border-radius: 6px;
+    }
+
+    #hr{
+        width: 75%;
+    }
+
+    @media screen and (max-width: 600px) {
+        .service{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .rent img{
+            width: 270px;
+            height: 150px;
+        }
+        
+    }
+
+</style>
+
+<body>
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="homenav">
+                <a href="Home.html" id="Banco">Banco Fortuno</a>
+            </div>
+            <div class="navsection">
+                    <ul class="navlinks">
+                    <li><a href="Home.html" id="home">Home</a></li>
+                    <li><a href="MortgageCal.html">Mortage Calculator</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="Services.html">Our Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   <!--Services--> 
+    <div>
+        <h1>OUR SERVICES</h1>
+        <hr id="hr">
+    </div>
+    <di class="intro">
+        <p>Here at Banco Fortuno, we are committed to providing a wide range of 
+            financial services to meet the needs of our various clients.
+            Whether its a mortgage, loan or rent we are here to help
+        </p>
+    </di>
+
+    <div class="service">
+        
+        <div class="rent">
+            <div id="img">
+                <img src="banking.png" alt="banking" width="350px" height="250px">
+            </div>
+            <div class="button">Learn More</div>
+            <div class="writing">
+                <p> Suspendisse tristique ipsum et lectus aliquet molestie. 
+                    Praesent vel ex tempor, molestie diam non, lobortis enim. 
+                    Quisque ipsum purus, auctor a odio at, tempus tristique leo. 
+                    Duis eu nulla in tellus commodo porta. </p>
+            </div>
+        </div>
+
+        <div class="rent">
+            <div class="img">
+                <img src="card.jpg" alt="banking" width="350px" height="250px">
+            </div>
+            <div class="button">Learn More</div>
+            <div class="writing">
+                <p> Maecenas rutrum rutrum libero, id efficitur neque rutrum in. 
+                    Proin luctus neque nec auctor facilisis. 
+                    Etiam aliquam elit eget lectus pulvinar, sed malesuada augue fermentum.</p>
+            </div>
+        </div>
+
+        <div class="rent">
+            <div class="img">
+                <img src="building.jpg" alt="banking" width="350px" height="250px">
+            </div>
+            <div class="button">Learn More</div>
+            <div class="writing">
+                <p>Pellentesque in fringilla nisl, pharetra aliquet ipsum. 
+                    Suspendisse faucibus purus et lectus placerat suscipit.
+                    Fusce posuere bibendum arcu vel euismod.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+<footer class="footer">
+    <div class="footcontent">
+        <div class="contactdet">
+            <div class="contact">
+                <p>Email:bancofortuno@gmail.com</p>
+                <p>Telephone: +44 7467 90901</p>
+                <p>Address: España, Madrid</p>
+                <p> Postcode: MD20 20P</p>
+            </div>
+        </div>
+        <div class="services">
+            <h5>Services</h5>
+            <p>Rent</p>
+            <p>Mortgage</p>
+            <p>Loan</p>
+            <p>Finance advise</p>
+            <p>Money</p>
+            <p>Calcutions</p>
+        </div>
+    </div>
+
+    <hr>
+    <div class="bottom">
+        <div class="copyright">
+            <p>©Banco Fortuno. All Rights Reserved</p>
+        </div>
+        <div class="icons">
+            <a href="instagram.com"><img src="instagram.png" alt="instagram" width="60px" height="40px"></a>
+            <a href="twitter.com"><img src="twitter.png" alt="twitter" width="40px" height="40px"></a>
+            <a href="linkedin.com"><img src="linkedin.png" alt="linkedin" width="40px" height="40px" ></a>
+
+        </div>
+    </div>
+</footer>
+
+</html>
